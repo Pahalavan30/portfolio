@@ -19,7 +19,7 @@ const grotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://lavankandeepan.vercel.app"),
+  metadataBase: new URL("https://pahalavankandeepan.vercel.app"),
   title: "Pahalavan Kandeepan | Data Analytics & Data Science",
   description:
     "Pahalavan Kandeepan is a final-year Computer Science (Data Science) student at Deakin University, Melbourne. Projects in audit analytics, machine learning and Power BI. Open to data analytics, data science and audit analytics internships.",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     title: "Pahalavan Kandeepan | Data Analytics & Data Science",
     description:
       "Final-year Computer Science (Data Science) student at Deakin University, Melbourne. Open to data analytics, data science and audit analytics internships.",
-    url: "https://lavankandeepan.vercel.app",
+    url: "https://pahalavankandeepan.vercel.app",
     siteName: "Pahalavan Kandeepan",
     locale: "en_AU",
     type: "website",
